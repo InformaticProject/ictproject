@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css?family=Edu Australia VIC WA NT Hand Precursive');
+
+/* body {
+  background-image: url(../../../../Downloads/f8a70144eb881afe78df0164e657e966.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+} */
+
+body{
+  background: linear-gradient(45deg, #ff7b00 0%, #030303 100%);
+}
+
+body {
+  font-family: Edu Australia VIC WA NT Hand Precursive, serif;
+}
+
+.collapse .navbar-collapse.nav-link.active{
+  color: white;
+}
+.nav-link {
+    color: yellow;
+}
+
+
+.navbar-brand img {
+  width: 50px;
+  padding-left: 0;
+}
+.navbar-toggler {
+    background-color: rgb(146, 146, 146);;
+}
+.card {
+  width: 100%;
+}
+.card>img {
+  width: 100%;
+}
+.card {
+  background: none;
+  border-color: yellow;
+  color: yellow;
+}
+.btn.btn-primary {
+  background-color: black;
+  color: yellow;
+}
+.korzina {
+  border-style: solid;
+  color: yellow;
+  border-width: 0.5px;
+  margin-top: 20px;
+}
